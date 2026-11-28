@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-11-28T12:54:31+00:00
-- 扫描耗时：129.9 秒
-- GitHub 赏金候选：**2** 条
+- 生成时间：2026-11-28T22:30:20+00:00
+- 扫描耗时：128.0 秒
+- GitHub 赏金候选：**1** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**3** 条
 - 需求信号：**20** 条
@@ -17,15 +17,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★10 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-27T20:00:07Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
-
-### 2. [[Intern] Channel adapter unit & mock webhook tests (Slack, Discord, Telegram)](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/bot`
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★10 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-27T20:00:07Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -165,6 +157,8 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- 判断の記録: 2026-11-29 夜間の自動作業（#278/#279 以降の Issue 着手） — `harry2480/utter` (6 评论)
+  - https://github.com/harry2480/utter/issues/300
 - Update 'Configure DynamoDB point-in-time recovery and deletion protection using  — `CloudBytes-Academy/CloudBytes.dev` (0 评论)
   - https://github.com/CloudBytes-Academy/CloudBytes.dev/issues/300
 - Launch plan: get the first outside users — `Stocastico/rullino` (0 评论)
@@ -187,8 +181,6 @@
   - https://github.com/PsychQuant/macdoc/issues/300
 - docs: update user guide and skills for konductor metrics after #207 — `aws-solutions/konductor` (0 评论)
   - https://github.com/aws-solutions/konductor/issues/300
-- [Docs] Use the Vault Build Target Shown by the Deployment Artifact — `dev-kiki0/kikis-app` (0 评论)
-  - https://github.com/dev-kiki0/kikis-app/issues/300
 
 ---
 
