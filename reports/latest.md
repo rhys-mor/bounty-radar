@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-11-29T07:11:27+00:00
-- 扫描耗时：130.7 秒
+- 生成时间：2026-11-29T16:55:44+00:00
+- 扫描耗时：121.6 秒
 - GitHub 赏金候选：**3** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**3** 条
@@ -24,16 +24,16 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T05:14:24Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T07:54:19Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 31 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [[Intern] Clean-room air-gapped local boot & full `/v1` + `/mcp` smoke script](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T05:14:24Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T07:54:19Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 31 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -166,7 +166,7 @@
   - https://github.com/rodrigompy/bugb/issues/1
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 35 人 ｜ 尝试中 54 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 36 人 ｜ 尝试中 55 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
