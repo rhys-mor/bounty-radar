@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-11-28T22:30:20+00:00
-- 扫描耗时：128.0 秒
-- GitHub 赏金候选：**1** 条
+- 生成时间：2026-11-29T07:11:27+00:00
+- 扫描耗时：130.7 秒
+- GitHub 赏金候选：**3** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**3** 条
 - 需求信号：**20** 条
@@ -16,8 +16,24 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/bot`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★10 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-27T20:00:07Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★10 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T05:40:03Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 32 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+
+### 2. [[Intern] Multi-arch OCI (`ghcr.io/hanzoai/cloud-oss:main`) & `compose.yml` verification](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T05:14:24Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+
+### 3. [[Intern] Clean-room air-gapped local boot & full `/v1` + `/mcp` smoke script](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-29T05:14:24Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 30 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -30,7 +46,7 @@
 - 自动适配度：**优** ｜ 结算通道：`unknown`
 - 大陆可收款：❓ 需确认
 - 标签：Price: 75 USD, Time: <1 Hour, Priority: 2 (Medium)
-- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；13 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
+- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；14 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
 
 ### P2. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6239)
 
@@ -102,7 +118,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；4 条评论，竞争中等；有 17 个真人合并PR；11 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；4 条评论，竞争中等；有 17 个真人合并PR；12 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -150,7 +166,7 @@
   - https://github.com/rodrigompy/bugb/issues/1
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 35 人 ｜ 尝试中 53 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 35 人 ｜ 尝试中 54 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
